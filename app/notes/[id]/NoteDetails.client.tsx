@@ -4,11 +4,11 @@ import { useQuery } from "@tanstack/react-query";
 import { fetchNoteById } from "@/lib/api/notes";
 import css from "./NoteDetails.module.css";
 
-interface NoteDetailsProps {
+interface NoteDetailsClientProps {
   id: string;
 }
 
-export default function NoteDetails({ id }: NoteDetailsProps) {
+export default function NoteDetailsClient({ id }: NoteDetailsClientProps) {
   const {
     data: note,
     isLoading,

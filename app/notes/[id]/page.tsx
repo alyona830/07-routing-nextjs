@@ -4,8 +4,8 @@ import {
   dehydrate,
 } from "@tanstack/react-query";
 import { fetchNoteById } from "@/lib/api/notes";
-import NoteDetails from "@/components/NoteDetails/NoteDetails";
-import css from "@/components/NoteDetails/NoteDetails.module.css";
+import NoteDetailsClient from "./NoteDetails.client";
+import css from "./NoteDetails.module.css";
 
 interface NoteDetailsPageProps {
   params: Promise<{ id: string }>;
@@ -26,7 +26,7 @@ export default async function NoteDetailsPage({
     <main className={css.main}>
       <div className={css.container}>
         <HydrationBoundary state={dehydrate(queryClient)}>
-          <NoteDetails id={id} />
+          <NoteDetailsClient id={id} />
         </HydrationBoundary>
       </div>
     </main>

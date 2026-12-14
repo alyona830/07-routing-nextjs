@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import Modal from "@/components/Modal/Modal";
-import NoteDetails from "@/components/NoteDetails/NoteDetails";
+import NoteDetailsClient from "@/app/notes/[id]/NoteDetails.client";
 
 interface NotePreviewClientProps {
   id: string;
@@ -17,7 +17,7 @@ export default function NotePreviewClient({ id }: NotePreviewClientProps) {
 
   return (
     <Modal onClose={handleClose}>
-      <NoteDetails id={id} />
+      <NoteDetailsClient id={id} />
     </Modal>
   );
 }
