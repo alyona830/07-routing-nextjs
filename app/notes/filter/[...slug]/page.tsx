@@ -4,7 +4,7 @@ import {
   QueryClient,
   dehydrate,
 } from "@tanstack/react-query";
-import { fetchNotes } from "@/lib/api/notes";
+import { fetchNotes } from "@/lib/api";
 import NotesClient from "./Notes.client";
 
 const tags = ["Todo", "Work", "Personal", "Meeting", "Shopping"];
